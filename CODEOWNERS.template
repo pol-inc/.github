@@ -1,0 +1,8 @@
+# Copy to .github/CODEOWNERS in the repository.
+# Replace the team with the one that reviews changes here. The team needs Write on the repository,
+# otherwise GitHub marks the file invalid (check: gh api repos/pol-inc/<repo>/codeowners/errors).
+* @pol-inc/<team>
+
+# Infrastructure and CI changes are reviewed by SRE.
+/.github/workflows/ @pol-inc/sre
+/terraform/ @pol-inc/sre
